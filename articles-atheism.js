@@ -7,7 +7,8 @@ const articles_atheism = [
     "title": "The World We Live In - Aomnism: Part 1",
     "subtitle": "Why a plural, religiously charged West needs a new kind of atheism",
     "stream": [
-      "atheism"
+      "atheism",
+      "reports"
     ],
     "briefType": null,
     "date": "December 19, 2026",
